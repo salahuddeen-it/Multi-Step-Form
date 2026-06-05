@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Professional Multi Step Form</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+
+</head>
+<body>
+
+<button id="themeToggle" class="theme-btn">
+    <i class="fas fa-moon"></i>
+</button>
+
+<div class="container">
+
+    <h1>Multi Step Registration Form</h1>
+
+    <!-- Step Circles -->
+
+    <div class="steps-container">
+
+        <div class="step-circle active" data-step="1">
+            1
+        </div>
+
+        <div class="line"></div>
+
+        <div class="step-circle" data-step="2">
+            2
+        </div>
+
+        <div class="line"></div>
+
+        <div class="step-circle" data-step="3">
+            3
+        </div>
+
+        <div class="line"></div>
+
+        <div class="step-circle" data-step="4">
+            4
+        </div>
+
+    </div>
+
+    <!-- Progress -->
+
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <form id="multiStepForm">
+
+        <!-- STEP 1 -->
+
+        <div class="step active">
+
+            <h2>Personal Information</h2>
+
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" id="name">
+            </div>
+
+            <div class="input-group">
+                <label>Email</label>
+                <input type="email" id="email">
+            </div>
+
+            <button type="button" class="next-btn">
+                Next
+            </button>
+
+        </div>
+
+        <!-- STEP 2 -->
+
+        <div class="step">
+
+            <h2>Contact Information</h2>
+
+            <div class="input-group">
+                <label>Phone Number</label>
+                <input type="tel" id="phone">
+            </div>
+
+            <div class="input-group">
+                <label>City</label>
+                <input type="text" id="city">
+            </div>
+
+            <div class="buttons">
+
+                <button
+                type="button"
+                class="prev-btn">
+                    Previous
+                </button>
+
+                <button
+                type="button"
+                class="next-btn">
+                    Next
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- STEP 3 -->
+
+        <div class="step">
+
+            <h2>Account Details</h2>
+
+            <div class="input-group">
+                <label>Username</label>
+                <input type="text" id="username">
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input
+                type="password"
+                id="password">
+
+                <div class="strength">
+                    <div
+                    id="strengthBar">
+                    </div>
+                </div>
+
+                <small id="strengthText">
+                    Password Strength
+                </small>
+                <div class="input-group">
+
+<label>Confirm Password</label>
+
+<input
+type="password"
+id="confirmPassword">
+
+</div>
+
+            </div>
+
+            <div class="buttons">
+
+                <button
+                type="button"
+                class="prev-btn">
+                    Previous
+                </button>
+
+                <button
+                type="button"
+                class="next-btn">
+                    Review
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- STEP 4 -->
+
+        <div class="step">
+
+            <h2>Review Information</h2>
+
+            <div id="summary"></div>
+
+            <div class="buttons">
+
+                <button
+                type="button"
+                class="prev-btn">
+                    Previous
+                </button>
+
+                <button
+                type="submit"
+                class="submit-btn">
+                    Submit
+                </button>
+
+            </div>
+
+        </div>
+
+    </form>
+
+</div>
+
+<!-- Toast -->
+
+<div id="toast"></div>
+
+<!-- Success Modal -->
+
+<div class="modal" id="successModal">
+
+    <div class="modal-content">
+
+        <i class="fas fa-circle-check"></i>
+
+        <h2>Success!</h2>
+
+        <p>
+            Form Submitted Successfully.
+        </p>
+
+        <button id="closeModal">
+            Close
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
