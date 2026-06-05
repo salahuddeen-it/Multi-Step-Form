@@ -232,6 +232,11 @@ margin-top:15px;
 background:#097291d0;
 }
 
+body.dark .modal-content{
+background:#1f2937;
+color:white;
+}
+
 @media(max-width:600px){
 
 .buttons{
